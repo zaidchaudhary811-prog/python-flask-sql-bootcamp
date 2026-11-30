@@ -2,7 +2,7 @@
 product_name = "Notebook"
 product_code = "NB-001"
 stock = 25
-low_stock_limit = 5
+low_stock_limit = 20
 
 # Ask for the product code and clean it (remove spaces, make uppercase)
 code = input("Enter product code: ").strip().upper()
